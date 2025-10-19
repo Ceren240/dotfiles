@@ -1,0 +1,7 @@
+[user]
+	name = Ceren Biyiklioglu
+	email = cebi5255@bht-berlin.de
+[pull]
+	rebase = false
+[init]
+	defaultBranch = main
