@@ -96,3 +96,6 @@ temp
 
 # ignore OSX system files
 .DS_Store
+.ssh/
+.env.*
+node_modules/
